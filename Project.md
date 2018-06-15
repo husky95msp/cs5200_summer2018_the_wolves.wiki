@@ -1,0 +1,61 @@
+# Description
+## Problem statement
+There are millions and millions of songs present till date consisting of multiple genres, composed by countless artists and bands. According to a study, it would take 304 years to listen 24/7 all the songs present just in spotify. Filtering through all this ocean of music and finding out which are your favorites is quite a cumbersome task.  There is a need for a platform which can make this task easy and fun to do. 
+## Proposed solution
+A web based application which acts as a social platform for all music lovers to search, browse, or like the tracks, artists, albums and even the playlist created by other users. A subset of users which act as official reviewers have the ability to rate a song based on their expertise in the associated genre. Users can create playlists and make it public, which then other users can follow or like. An other subset of users which are artists can create and upload their own songs/ albums to the website. All the pre-existing data about tracks, album, artists, etc. will be taken from the rich external database and API of spotify.
+## Potential Domain Objects
+1. Playlist
+2. Review
+3. Track
+4. Album
+## Potential Human Users
+1. Member
+2. Artist
+3. Reviewer
+## User Goals
+1. Member
+    1. Like a track
+    2. Follow another user
+    3. Create a playlist
+2. Artist
+    1. Create an Album
+    2. Upload a new song
+    3. Delete his/her album
+3. Reviewer
+    1. Write a review of an album/track.
+    2. Rate a track (as a critic)
+    3. Rate an album (as a critic)
+
+## User to User Relations
+1. Member
+    1. A member can follow another member which can be an artist, a reviewer or just another member.
+    2. A 
+2. Artist
+    1. An artist has followers which are members/reviewers.
+    2. An artist uploads a track which can be liked/reviewed by other type of users.
+3. Reviewer
+    1.A reviewer can 
+    2. 
+
+## User to Domain Object Relations
+1. Member
+    1. 
+    2. 
+2. Artist
+    1. 
+    2. 
+3. Reviewer
+    1.
+    2.
+
+## Domain Object to Domain Object Relations
+1. Track
+    1. 
+    2. 
+2. Playlist
+    1. 
+    2. 
+3. Reviews
+    1.
+    2.
+
