@@ -13,49 +13,49 @@ A web based application which acts as a social platform for all music lovers to 
 2. Artist
 3. Reviewer
 ## User Goals
-1. Member
+### 1. Member
     1. Like a track
     2. Follow another user
     3. Create a playlist
-2. Artist
+### 2. Artist
     1. Create an Album
     2. Upload a new song
     3. Delete his/her album
-3. Reviewer
+### 3. Reviewer
     1. Write a review of an album/track.
     2. Rate a track (as a critic)
     3. Rate an album (as a critic)
 
 ## User to User Relations
-1. Member
+### 1. Member
     1. A member can follow another member which can be an artist, a reviewer or just another member.
     2. A 
-2. Artist
+### 2. Artist
     1. An artist has followers which are members/reviewers.
     2. An artist uploads a track which can be liked/reviewed by other type of users.
-3. Reviewer
+### 3. Reviewer
     1.A reviewer can 
     2. 
 
 ## User to Domain Object Relations
-1. Member
+### 1. Member
     1. 
     2. 
-2. Artist
+### 2. Artist
     1. 
     2. 
-3. Reviewer
+### 3. Reviewer
     1.
     2.
 
 ## Domain Object to Domain Object Relations
-1. Track
+### 1. Track
     1. 
     2. 
-2. Playlist
+### 2. Playlist
     1. 
     2. 
-3. Reviews
+### 3. Reviews
     1.
     2.
 
