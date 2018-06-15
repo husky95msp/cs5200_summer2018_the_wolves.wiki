@@ -35,35 +35,32 @@ A member is a human user which has registered and logged into the website. A mem
 ### 1. Member
     
     1. A member can follow another member which can be an artist, a reviewer or just another member.
-    2. A 
 ### 2. Artist
     
     1. An artist has followers which are members/reviewers.
     2. An artist uploads a track which can be liked/reviewed by other type of users.
 ### 3. Reviewer
     
-    1.A reviewer can 
-    2. 
+    1. A reviewer can follow artists like an ordinary member
+    2. A reviewer can rate albums/tracks of members who are artists
 
 ## User to Domain Object Relations
 ### 1. Member
-    1. 
-    2. 
+    1. A member can create a playlist
+    2. A member can like a track
+    3. A member can follow another member/artist
 ### 2. Artist
-    1. 
+    1. Artist can create a track and optionally add it to an album
     2. 
 ### 3. Reviewer
-    1.
-    2.
+    1. A reviewer can write a review for a track
+    2. A reviewer can rate a track
 
 ## Domain Object to Domain Object Relations
 ### 1. Track
-    1. 
-    2. 
+    1. A track can be added to a playlist
 ### 2. Playlist
-    1. 
-    2. 
+    1. Tracks constitute a playlist
 ### 3. Reviews
-    1.
-    2.
+    1. Reviews can be given for a track
 
