@@ -4,10 +4,10 @@ There are millions and millions of songs present till date consisting of multipl
 ## Proposed solution
 A web based application which acts as a social platform for all music lovers to search, browse, or like the tracks, artists, albums and even the playlist created by other users. A subset of users which act as official reviewers have the ability to rate a song based on their expertise in the associated genre. Users can create playlists and make it public, which then other users can follow or like. An other subset of users which are artists can create and upload their own songs/ albums to the website. All the pre-existing data about tracks, album, artists, etc. will be taken from the rich external database and API of spotify.
 ## Potential Domain Objects
-1. Playlist
-2. Review
-3. Track
-4. Album
+### 1. Playlist
+### 2. Review
+### 3. Track
+### 4. Album
 ## Potential Human Users
 1. Member
 2. Artist
