@@ -71,6 +71,5 @@ A reviewer is a human user which is also a member of the website. Along with all
     2. A playlist can have multiple reviews.
 ### 3. Reviews
     1. A review can be written for a track.
-    2. A review can be written for an album.
     3. A review can be written for a playlist.
 
