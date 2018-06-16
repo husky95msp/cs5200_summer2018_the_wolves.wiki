@@ -73,3 +73,6 @@ A reviewer is a human user which is also a member of the website. Along with all
     1. A review can be written for a track.
     3. A review can be written for a playlist.
 
+## External API Usage
+### Spotify API
+The rich API of Spotify website will be used in this project.The API will be used to fetch the track data, albums, artists data for the user to search and like. Some of the API data will be cached to local database for faster access. All the API calls will be from the client side. 
