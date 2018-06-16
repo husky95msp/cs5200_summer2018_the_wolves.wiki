@@ -14,8 +14,9 @@ A Track is an object which contains the title of the associated song, it's genre
 An album is an object which is a collection of tracks by an artist/band. It contains the name of the album, the popularity of that album, the album_art(cover image) of the album.
 ## Potential Human Users
 ### 1. Member
-A member is a human user which has registered and logged into the website. A member has facility to like any song he/she prefers. Additionally a member can create and save a playlist. Members has access to their profiles, where they can change their password, profile image etc. An anonymous user can register to the website by entering information firstname, lastname, username, password
+A member is a human user which has registered and logged into the website. A member has facility to like any song he/she prefers. Additionally a member can create and save a playlist. Members has access to their profiles, where they can change their password, profile image etc. An anonymous user can register to the website by entering information firstname, lastname, username, password, and email.
 ### 2. Artist
+An artist is a human user which is also a member of the website. Along will all the features available for members, artists can additionally upload their work to the website
 ### 3. Reviewer
 ## User Goals
 ### 1. Member
