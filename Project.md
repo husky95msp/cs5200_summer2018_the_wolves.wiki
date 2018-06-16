@@ -16,55 +16,61 @@ An album is an object which is a collection of tracks by an artist/band. It cont
 ### 1. Member
 A member is a human user which has registered and logged into the website. A member has facility to like any song he/she prefers. Additionally a member can create and save a playlist. Members has access to their profiles, where they can change their password, profile image etc. An anonymous user can register to the website by entering information firstname, lastname, username, password, and email.
 ### 2. Artist
-An artist is a human user which is also a member of the website. Along will all the features available for members, artists can additionally upload their work to the website
+An artist is a human user which is also a member of the website. Along with all the features available for members, artists can additionally upload their songs/album to the website. An artist is associated with multiple tracks.
 ### 3. Reviewer
+A reviewer is a human user which is also a member of the website. Along with all the features available for members, reviewers can write official reviews/critic about any track/album. A reviewer can also rate a song which normal members cannot do.
 ## User Goals
 ### 1. Member
-    1. Like a track
-    2. Follow another user
-    3. Create a playlist
+    1. A member can like a track/playlist by pressing the like button.
+    2. A member can follow another member/artist.
+    3. A member can create/delete/edit a playlist and it's name.
 ### 2. Artist
-    1. Create an Album
-    2. Upload a new song
-    3. Delete his/her album
+    1. An artist can create/delete an Album under his/her name.
+    2. An artist can publish a new song as a single or a part of an album under his/her name.
+    3. An artist can update a new cover pic for a track/album.
 ### 3. Reviewer
-    1. Write a review of an album/track.
-    2. Rate a track (as a critic)
-    3. Rate an album (as a critic)
+    1. A reviewer can write a detailed review of an album/track.
+    2. A reviewer can rate a track between 1-10 stars (as a critic)
+    3. A reviewer can rate an album between 1-10 stars (as a critic)
 
 ## User to User Relations
 ### 1. Member
     
-    1. A member can follow another member which can be an artist, a reviewer or just another member.
-    2. A 
+    1. A member follows/unfollows another member which can be an artist, a reviewer or just another member.
+    2. A member can view another user's profile.
 ### 2. Artist
     
     1. An artist has followers which are members/reviewers.
     2. An artist uploads a track which can be liked/reviewed by other type of users.
 ### 3. Reviewer
     
-    1.A reviewer can 
-    2. 
+    1. A reviewer can endorse an artist.
+    2. A reviewer can follow other reviewers.
 
 ## User to Domain Object Relations
 ### 1. Member
-    1. 
-    2. 
+    1. A member can create a playlist.
+    2. A member can add multiple tracks to a playlist.
+    3. A member can like a track.
+    4. A member can like an album.
 ### 2. Artist
-    1. 
-    2. 
+    1. An artist can upload a track to an album.
+    2. An artist can create an album.
+    3. An artist can delete his/her track/album.
 ### 3. Reviewer
-    1.
-    2.
+    1. A reviewer can write a review for a track.
+    2. A reviewer can rate a track or an album.
 
 ## Domain Object to Domain Object Relations
 ### 1. Track
-    1. 
-    2. 
+    1. A track belongs to an album.
+    2. A track can have multiple reviews.
+    3. A track can be a part of multiple playlists.
 ### 2. Playlist
-    1. 
-    2. 
+    1. A playlist consists of multiple tracks.
+    2. A playlist can have multiple reviews.
 ### 3. Reviews
-    1.
-    2.
+    1. A review can be written for a track.
+    2. A review can be written for an album.
+    3. A review can be written for a playlist.
 
