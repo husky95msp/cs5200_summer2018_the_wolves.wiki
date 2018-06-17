@@ -15,6 +15,7 @@ A reviewer can provide a review for a track. A review can be textual or a rating
 A track has a Genre which is an enumeration type.
 
 An anonymous user can only search for tracks, artists, etc. He/she does not have his/her own data. They do not invoke any database operation. They just make call to the API.
+
 An admin can control everything. Ex: delete local user profiles, delete someone's liked songs, etc.
 
 # Sequence Diagrams
