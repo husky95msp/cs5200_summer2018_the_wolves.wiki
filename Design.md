@@ -1,5 +1,18 @@
 # Class Diagram
 ![Class Diagram](https://github.com/husky95msp/cs5200_summer2018_the_wolves/blob/master/Diagrams/class_diag.jpg)
+### Description
+A user is person who has an account on our website. An artist ans a reviewer are also a type of user. They too need to have an account on the website. They can perform the basic functions as a user as well as their specialized function. 
+They are represented as a specialization/generalization.
+
+A user can also follow any other user including artist or reviewer. It is represented as a self reference association.
+A user can also 'like' one or more tracks which will be stored in a 'Like' table. A single track can be liked by many uses.
+A user can create 0 or more playlists. Playlists are comprised of tracks. A playlist can also be empty.
+
+An artist can upload an album. An album has to be constituted by one or more tracks. A track can exist independently too as a single.
+
+A reviewer can provide a review for a track. A review can be textual or a rating. One reviewer can provide a single review for a particular track
+
+A track has a Genre which is an enumeration type.
 
 # Sequence Diagrams
 
