@@ -35,7 +35,9 @@ An artist can upload a track. He can either create a new album and add track to 
 ### Figure
 ![domain to domain ](https://github.com/husky95msp/cs5200_summer2018_the_wolves/blob/master/Diagrams/Domain_to_domain.jpg)
 ### Description
-
+A track can be added to any playlist and a playlist contains multiple tracks, the playlist record is updated in the database whenever a new track is added to it.
+A review can belong to any selected track. a review is created for a track whenever a reviewer interacts with the write review button in the website UI, and the record of track and it's associated review is stored/ updated in the database.
+A review can also belong to a certain playlist. a review is created for a playlist whenever a reviewer interacts with the write review button in the website UI, and the record of playlist id and it's associated review is stored/ updated in the database. Reviews of any track/playlist is listed under the track/playlist page.
 
 ## System to API
 ### Figure
