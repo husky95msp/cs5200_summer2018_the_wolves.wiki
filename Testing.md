@@ -1,0 +1,28 @@
+1. **User related to another user**:
+We have provided a functionality for a user to follow or unfollow(if already following) another user.
+Login as ______. Click on the user tab under the search panel.
+Type in something in the search bar to search for a user. You will see a list of matching users. 
+On each user tile you will find a follow button(unfollow button if you are already following that user) on the right. 
+Click on the follow button. You are now following that user.
+You can check it by clicking on your profile. Select 'Profile'. Select 'following'. 
+You will see the list of users who you are following.
+
+You can also check this by selecting all rows of the 'follows' table in the SQL database.
+
+2. **User searches domain objects**
+Any user (including anonymous users) can search for a track by it's title or by typing the name of the artist.
+A list of tracks is displayed. However, an anonymous user will be prompted to login if he chooses to like a track. We have not provided an option for anonymous user to create a playlist or add track to a playlist.
+A logged in user can also search for other users. 
+A user tab will appear under the search bar if you are logged in. Here, you can search for other users.
+
+3. **A user views details of domain object**
+Login as any user. Search for a track.
+Click on any track from the list if tracks. Here, you can see the reviews and rating given for the track along with the name of the reviewer who gave them.
+If you have logged in as a reviewer, you are given an option to add a review for the track as well.
+You can also search for a user. Click on the user to view him/her. Here, you can see the details of the user as well as the songs he/she has marked as favorite.
+
+4. **User views related domain objects**
+A user has an option to mark any track as a favorite. The user can then view his/her favorite tracks in the "Favorites" tab besides his/her profile icon.
+Similarly, the user can view all the playlists he/she created in the "Playlist" tab. He can also view all the tracks that comprise a playlist by clicking on the playlist name.
+
+5. ****
