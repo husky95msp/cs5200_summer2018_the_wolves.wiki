@@ -35,11 +35,11 @@ Here, you can see your user1's followers (user2 in this case) and the users he/s
 6. **User related to domain object**
 We have provided functionality for a user to mark and add a track to his "favorites" collection. Additionally, the user can also create a playlist and add tracks to it or any other previously created playlist.
 
-Login as an user. Search for a track. Click on the "star" icon to mark the track as a liked track. 
+ Login as an user. Search for a track. Click on the "star" icon to mark the track as a liked track. 
 Click on the "Favorites" tab on the top right corner of the screen. You should see the track you liked in this page. You can similarly unlike the track by simply clicking on the star icon again. 
 You can also check this functionality by selecting rows from the "likes" table in the MySQL database.
 
-To create a playlist, login as any user. Switch over to the "Playlist" tab. Create a new playlist by adding a name for it. A playlist will be created for the logged in user.
+ To create a playlist, login as any user. Switch over to the "Playlist" tab. Create a new playlist by adding a name for it. A playlist will be created for the logged in user.
 Now, search for a track. Click on add to playlist icon. Select the name of the playlist you just created.
 The track is now added to the playlist. Go to the "Playlist" tab again and click on the name of the playlist you created earlier. You should be able to see the track in the playlist.
 To verify this select rows from the "track_playlist" and "playlist" table.
