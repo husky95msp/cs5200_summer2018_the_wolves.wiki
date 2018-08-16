@@ -44,4 +44,15 @@ Now, search for a track. Click on add to playlist icon. Select the name of the p
 The track is now added to the playlist. Go to the "Playlist" tab again and click on the name of the playlist you created earlier. You should be able to see the track in the playlist.
 To verify this select rows from the "track_playlist" and "playlist" table.
 
-7. 
+7. **Domain object related to another domain object**
+We have provided a functionality to add a track to playlist. A user can add select a track and add it to an already created playlist.
+Login as any user. Search for a track. Click on "add to playlist" icon. Choose a playlist. Add track to it.
+If the playlist is not already created, create a playlist first by going to the "Playlist" tab.
+To check if the track is added to the playlist, navigate to the "Playlist" tab. Click on the name of the playlist you added the track to. You should be able to see the track in the playlist.
+
+A reviewer can also add a review for a track. When a user clicks on a track, he can see all the reviews the track has and by whom it was reviewed by.
+Login as a reviewer(_____). Search for a track. Click on it. Add a review and submit.
+Now login as any user. Search for the same track. Click on it. You should be able to see a review for the track given by _____. Similarly, multiple reviews are displayed for a track if they are submitted.
+
+8. 
+9. 
