@@ -1,12 +1,11 @@
 1. **User related to another user**:
 We have provided a functionality for a user to follow or unfollow(if already following) another user.
-Login as ______. Click on the user tab under the search panel.
+Login as any user. Click on the user tab under the search panel.
 Type in something in the search bar to search for a user. You will see a list of matching users. 
 On each user tile you will find a follow button(unfollow button if you are already following that user) on the right. 
 Click on the follow button. You are now following that user.
 You can check it by clicking on your profile. Select 'Profile'. Select 'following'. 
 You will see the list of users who you are following.
-
 You can also check this by selecting all rows of the 'follows' table in the SQL database.
 
 2. **User searches domain objects**
@@ -25,4 +24,10 @@ You can also search for a user. Click on the user to view him/her. Here, you can
 A user has an option to mark any track as a favorite. The user can then view his/her favorite tracks in the "Favorites" tab besides his/her profile icon.
 Similarly, the user can view all the playlists he/she created in the "Playlist" tab. He can also view all the tracks that comprise a playlist by clicking on the playlist name.
 
-5. ****
+5. **User views related user**
+A user can view his/her followers and the users he/she is following.
+Login as any user (say user1). Search for a user(say user3) and follow them.
+Now login as a different user (say user2). Follow user1 while logged in as user2.
+Now login back as user1.
+Go to the "Profile" tab by clicking your profile icon and selecting "Profile".
+Here, you can see your user1's followers (user2 in this case) and the users he/she is following (user3 in this case) in the respective tabs.
