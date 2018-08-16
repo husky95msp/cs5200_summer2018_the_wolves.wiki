@@ -54,5 +54,11 @@ A reviewer can also add a review for a track. When a user clicks on a track, he 
 Login as a reviewer(_____). Search for a track. Click on it. Add a review and submit.
 Now login as any user. Search for the same track. Click on it. You should be able to see a review for the track given by _____. Similarly, multiple reviews are displayed for a track if they are submitted.
 
-8. 
-9. 
+8. **Admin creates user**
+9. **Admin lists all users**
+Login as admin. Select the "Admin Panel" tab. You must be able to view all users here.
+
+10. **Admin edits/updates user**
+11. **Admin deletes user**
+Follow step 9. Click on the "delete" icon by any user to delete him.
+Verify this by by selecting rows from the "user" table in the MySQL database.
