@@ -1,3 +1,5 @@
+NOTE: The authorization token from the API expires after one hour of use. In case it expires, close the tab and reload the application in another tab
+
 We have created the following users with following roles:
 
 **Admin**
