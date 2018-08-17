@@ -67,6 +67,7 @@ The track is now added to the playlist. Go to the "Playlist" tab again and click
 To verify this select rows from the "track_playlist" and "playlist" table.
 
 7. **Domain object related to another domain object**
+
 We have provided a functionality to add a track to playlist. A user can add select a track and add it to an already created playlist.
 Login as any user. Search for a track. Click on "add to playlist" icon. Choose a playlist. Add track to it.
 If the playlist is not already created, create a playlist first by going to the "Playlist" tab.
