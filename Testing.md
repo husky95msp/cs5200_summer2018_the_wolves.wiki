@@ -1,17 +1,17 @@
 We have created the created the following users with following roles:
-1. **Admin**
+**Admin**
 username : admin,
 password : admin
 
-2. **User**
+**User**
 username : alice,
 password : pass
 
-3. **Artist**
+**Artist**
 username : bob,
 password : pass
 
-4. **Reviewer**
+ **Reviewer**
 username : charlie,
 password : pass
 
