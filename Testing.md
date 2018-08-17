@@ -16,6 +16,9 @@ username : charlie,
 password : pass
 
 
+
+
+
 1. **User related to another user**:
 We have provided a functionality for a user to follow or unfollow(if already following) another user.
 Login as any user. Click on the user tab under the search panel.
