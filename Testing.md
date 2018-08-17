@@ -1,3 +1,20 @@
+We have created the created the following users with following roles:
+1. Admin
+username : admin
+password : admin
+
+2. User
+username : alice
+password : pass
+
+3. Artist
+username : bob
+password : pass
+
+4. Reviewer
+username : charlie
+password : pass
+
 1. **User related to another user**:
 We have provided a functionality for a user to follow or unfollow(if already following) another user.
 Login as any user. Click on the user tab under the search panel.
