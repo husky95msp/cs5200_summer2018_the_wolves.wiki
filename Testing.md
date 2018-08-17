@@ -1,26 +1,18 @@
 We have created the created the following users with following roles:
-1. Admin
-
-username : admin
-
+1. **Admin**
+username : admin,
 password : admin
 
-2. User
-
-username : alice
-
+2. **User**
+username : alice,
 password : pass
 
-3. Artist
-
-username : bob
-
+3. **Artist**
+username : bob,
 password : pass
 
-4. Reviewer
-
-username : charlie
-
+4. **Reviewer**
+username : charlie,
 password : pass
 
 1. **User related to another user**:
