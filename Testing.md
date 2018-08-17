@@ -91,5 +91,6 @@ Click on it. You will be redirected to a form. Enter the new user data and click
 The user will be updated.
 
 11. **Admin deletes user**
-Follow step 9. Click on the "delete" icon by any user to delete him.
-Verify this by by selecting rows from the "user" table in the MySQL database.
+Login as admin. Select the "Admin Panel" tab. You will see a list of users. You will also see an "delete" button for each user.
+Click on it. The user will be deleted and removed from the list.
+Verify this by clicking on the admin panel again or by re-logging in.
