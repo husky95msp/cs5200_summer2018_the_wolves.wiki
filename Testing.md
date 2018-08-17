@@ -28,7 +28,6 @@ On each user tile you will find a follow button(unfollow button if you are alrea
 Click on the follow button. You are now following that user.
 You can check it by clicking on your profile. Select 'Profile'. Select 'following'. 
 You will see the list of users who you are following.
-You can also check this by selecting all rows of the 'follows' table in the SQL database.
 
 2. **User searches domain objects**
 Any user (including anonymous users) can search for a track by it's title or by typing the name of the artist.
@@ -59,12 +58,10 @@ We have provided functionality for a user to mark and add a track to his "favori
 
  Login as an user. Search for a track. Click on the "star" icon to mark the track as a liked track. 
 Click on the "Favorites" tab on the top right corner of the screen. You should see the track you liked in this page. You can similarly unlike the track by simply clicking on the star icon again. 
-You can also check this functionality by selecting rows from the "likes" table in the MySQL database.
 
  To create a playlist, login as any user. Switch over to the "Playlist" tab. Create a new playlist by adding a name for it. A playlist will be created for the logged in user.
 Now, search for a track. Click on add to playlist icon. Select the name of the playlist you just created.
 The track is now added to the playlist. Go to the "Playlist" tab again and click on the name of the playlist you created earlier. You should be able to see the track in the playlist.
-To verify this select rows from the "track_playlist" and "playlist" table.
 
 7. **Domain object related to another domain object**
 
