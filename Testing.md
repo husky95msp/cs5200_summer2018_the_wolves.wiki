@@ -1,4 +1,4 @@
-We have created the created the following users with following roles:
+We have created the following users with following roles:
 
 **Admin**
 username : admin,
@@ -85,6 +85,9 @@ To verify this, select rows of the "user" table. You will find the new created u
 Login as admin. Select the "Admin Panel" tab. You must be able to view all users here.
 
 10. **Admin edits/updates user**
+Login as admin. Select the "Admin Panel" tab. You will see a list of users. You will also see an edit button for each user.
+Click on it. You will be redirected to a form. Enter the new user data and click on update.
+The user will be updated.
 
 11. **Admin deletes user**
 Follow step 9. Click on the "delete" icon by any user to delete him.
