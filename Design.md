@@ -1,5 +1,5 @@
 # Class Diagram
-![Class Diagram](https://github.com/husky95msp/cs5200_summer2018_the_wolves/blob/master/Diagrams/class_diag.jpg)
+![Class Diagram](https://github.com/husky95msp/cs5200_summer2018_the_wolves/blob/master/Diagrams/diag.png)
 ### Description
 A user is person who has an account on our website. An artist ans a reviewer are also a type of user. They too need to have an account on the website. They can perform the basic functions as a user as well as their specialized function. 
 They are represented as a specialization/generalization.
